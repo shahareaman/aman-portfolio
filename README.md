@@ -1,16 +1,83 @@
-# React + Vite
+# 💼 Aman Laxman Shahare — Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, **dark-themed personal portfolio website** built with **React.js**, **Bootstrap 5**, and **Framer Motion**.  
+It features smooth animations, a glassmorphism-inspired design, and an interactive contact form powered by **EmailJS**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🪩 Live Preview
 
-## React Compiler
+🔗 **Demo Link:** (https://aman-portfolio-neon.vercel.app/) 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🌙 **Dark Glassmorphism UI** – elegant and modern visual design  
+- ⚛️ **Built with React.js** – fast, modular, and scalable components  
+- 🧭 **Smooth Page Animations** – using Framer Motion and AOS  
+- 💬 **Functional Contact Form** – integrated with EmailJS for direct messaging  
+- 📱 **Fully Responsive** – adapts perfectly to all screen sizes  
+- 🧩 **Modular Components** – Header, HeroSection, About, Skills, Projects, Contact, Footer  
+- 🎨 **Frosted Glass Effects** – premium blur background and glass card modals  
+
+---
+
+## 🧱 Tech Stack
+
+| Category | Technologies Used |
+|-----------|------------------|
+| **Frontend** | React.js, Bootstrap 5 |
+| **Animation** | Framer Motion, AOS (Animate On Scroll) |
+| **Email Integration** | EmailJS |
+| **Styling** | Custom CSS, Glassmorphism theme |
+| **Deployment** | Vercel / Netlify (recommended) |
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these simple steps to set up the project locally 👇
+
+```bash
+# Clone this repository
+git clone https://github.com/your-username/aman-portfolio-react.git
+
+# Navigate to project folder
+cd aman-portfolio-react
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+📁 Project Structure
+src/
+│
+├── components/
+│   ├── Header.jsx
+│   ├── HeroSection.jsx
+│   ├── About.jsx
+│   ├── Skills.jsx
+│   ├── Projects.jsx
+│   ├── Contact.jsx
+│   └── Footer.jsx
+│
+├── assets/
+│   ├── profile.jpg
+│   ├── project-images/
+│   └── icons/
+│
+├── App.jsx
+├── index.css
+└── main.jsx
+
+
+🧑‍💻 Author
+👋 Aman Laxman Shahare
+🎓 B.Tech CSE Student | 💻 UI Full Stack Developer
+
+
+🖤 Designed & Developed by Aman Laxman Shahare
+“A dark, glassy portfolio that reflects creativity and professionalism.”
